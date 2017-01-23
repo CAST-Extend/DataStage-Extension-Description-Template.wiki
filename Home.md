@@ -13,19 +13,19 @@ AI Admins who need to analyze applications which use IBM InfoSphere DataStage ET
 ## 1.1 Version
 The table below indicates the current version of the Extension and history of versions.
 
-Version: 1.3
-Date: 15 Sep 2016 
-Key notes: Current version
+* Version: 1.3
+* Date: 15 Sep 2016 
+* Key notes: Current version
 
 ## 1.2 Use Cases
 The Extension is covering the following use cases: please indicate here the Use cases of the Extension.
 
-Technology: Datastage
-Techno type: ETL
-KD: Yes
-FP count: Yes
-Sizing: Yes
-Quality: No
+* Technology: Datastage
+* Techno type: ETL
+* KD: Yes
+* FP count: Yes
+* Sizing: Yes
+* Quality: No
 
 # 2. Compatibility
 
@@ -47,10 +47,10 @@ DBMS Servers Compatibility
 * Microsoft - not compatible
 
 ## 2.3 Recent Implementation
-Date: September 2016
-Cast version: 7.3x
-Extension version: V1.3
-Key notes: Current version
+* Date: September 2016
+* Cast version: 7.3x
+* Extension version: V1.3
+* Key notes: Current version
 
 # 3. Prerequisites & Installation
 

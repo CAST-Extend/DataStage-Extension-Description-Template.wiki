@@ -6,6 +6,9 @@ Welcome to the DataStage-Extension-Description-Template wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
 
+## Instructions for AIP Console
+ Onboarding apps using UA nor UI profiles is not supported. The reason is identical: the common mechanism of all our analyzers including UA/UI based relies on Analysis Units (AU). As of now Console doesn't allow the creation of such AUs manually. It relies exclusively on Discoverers that create the AU automatically. Discoverers for UA/UI don't exist yet. 
+
 # 1. Description
 The Extension should be used in the following situations:
 AI Admins who need to analyze applications which use IBM InfoSphere DataStage ETL script tool. This is IBM Information Platforms Solutions suite. It uses a graphical notation to construct data integration solutions and is available in various versions such as the Server Edition, the Enterprise Edition, and the MVS Edition. If your application contains IBM InfoSphere DataStage ETL script  source code and you want to view these object types and their links with other objects, then you should install this extension.
